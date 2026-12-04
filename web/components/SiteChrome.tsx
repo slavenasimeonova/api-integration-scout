@@ -3,7 +3,7 @@ import styles from "./SiteChrome.module.css";
 
 export const AUTHOR = {
   name: "Slavena Simeonova",
-  role: "Integration architect, 7 years in enterprise telecom",
+  role: "Technical Business Owner, 7 years in enterprise telecom",
   github: "https://github.com/slavenasimeonova/api-integration-scout",
   linkedin: "https://www.linkedin.com/in/slavena-simeonova-a39868233/",
 };
