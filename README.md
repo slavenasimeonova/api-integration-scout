@@ -4,7 +4,7 @@
 
 ## Why I built this
 
-I'm an integration architect with 7 years in enterprise telecom, and the slowest part of every integration is reading vendor docs and working out what's actually documented and what's assumed. This agent does that first pass, and it never presents a guess as fact.
+I'm an Technical Business Analyst with 7 years in enterprise telecom, and the slowest part of every integration is reading vendor docs and working out what's actually documented and what's assumed. This agent does that first pass, and it never presents a guess as fact.
 
 ## What it does
 
